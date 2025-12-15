@@ -16,7 +16,7 @@ v1.0 2025.01.02
 
 
 """
-作者：Sean.f
+作者：Shawn.S
 日期：2025.03.12
 未经作者允许，请勿转载
 """
@@ -31,3 +31,4 @@ v1.0 2025.01.02
 7. 运行[check.py](check.py)，全自动获取可以提交的因子，如果有可以提交的因子会在[records](records)文件夹下产生submitable_alpha.csv文件
 8. 找到submitable_alpha.csv文件中可以提交的因子的id，修改[submit_alpha.py](submit_alpha.py)并且运行，可以自动提交因子
     
+
